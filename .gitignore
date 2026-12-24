@@ -1,0 +1,23 @@
+# R session files
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# Raw Olist tables (download from Kaggle; only the cleaned Group3_Customers.csv is shared)
+olist_*.csv
+*.zip
+
+# Working files: slide source and Excel cleaning drafts
+*.pptx
+*.xlsx
+~$*
+
+# Plots saved locally while running the script
+Rplots.pdf
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
